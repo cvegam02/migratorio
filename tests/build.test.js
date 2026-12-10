@@ -66,10 +66,10 @@ test("el botón de idioma enlaza a la otra página", () => {
 test("la página en inglés carga los archivos desde la carpeta de arriba", () => {
   assert.match(en, /href="\.\.\/styles\.css"/);
   assert.match(en, /src="\.\.\/script\.js"/);
-  assert.match(en, /src="\.\.\/assets\/moments\/moments\.js"/);
+  assert.match(en, /src="\.\.\/img\/anait-895\.webp"/);
   assert.match(en, /href="\.\.\/img\/favicon\.svg"/);
   assert.match(es, /href="styles\.css"/);
-  assert.match(es, /src="assets\/moments\/moments\.js"/);
+  assert.match(es, /src="img\/anait-895\.webp"/);
 });
 
 test("los enlaces de WhatsApp llevan el mensaje en el idioma de la página", () => {

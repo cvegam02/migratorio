@@ -9,7 +9,7 @@
   <meta name="description" content="{{description}}">
   <meta name="page-type" content="service">
   <meta name="site-kind" content="other">
-  <meta name="theme-color" content="#eeecea">
+  <meta name="theme-color" content="#1f2a22">
   <link rel="canonical" href="{{url}}">
   <link rel="alternate" hreflang="es" href="https://migratoriosmx.com/">
   <link rel="alternate" hreflang="en" href="https://migratoriosmx.com/en/">
@@ -33,15 +33,16 @@
   <link rel="stylesheet" href="{{base}}styles.css">
   <!-- La entrada del hero: el título y los botones esperan un instante y suben una sola vez. -->
   <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-  <link rel="modulepreload" href="{{base}}assets/moments/moments.js">
-  <link rel="modulepreload" href="{{base}}assets/moments/lib.js">
-  <link rel="modulepreload" href="{{base}}assets/moments/word-highlight/moment.js">
   <script src="{{base}}script.js" defer></script>
-  <script type="module" src="{{base}}assets/moments/moments.js"></script>
 </head>
 <body>
-  <!-- Diseño revisado con taste-skill: servicio · hero split · paleta three-stones · Onest · radio soft · menú centrado · pie oscuro · cierre con el nombre · botones tonal · inicial A · momento word-highlight -->
   <header class="nav nav--centre">
+    <div class="topbar">
+      <div class="wrap topbar__row">
+        <span><span lang="es">Hermosillo, Sonora · atención en línea en todo México</span><span lang="en">Hermosillo, Sonora · online help anywhere in Mexico</span></span>
+        <span><a href="mailto:migratoriosmxs@gmail.com">migratoriosmxs@gmail.com</a> · <a href="{{whatsappPlain}}" target="_blank" rel="noopener">+52 664 735 8258</a></span>
+      </div>
+    </div>
     <div class="wrap nav__bar">
       <a class="skip-link" href="#top"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
       <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">A</span>Anait Ceja</a>
@@ -53,7 +54,7 @@
       </nav>
       <div class="nav__actions">
         <a class="lang-toggle" href="{{otherHref}}" hreflang="{{otherLang}}" aria-label="{{switchLabel}}">{{otherName}}</a>
-        <a class="btn btn--primary" data-contact="whatsapp" href="{{whatsapp}}" target="_blank" rel="noopener"><span lang="es">Pide tu revisión gratis</span><span lang="en">Get a free case review</span></a>
+        <a class="btn btn--primary" data-contact="whatsapp" href="{{whatsapp}}" target="_blank" rel="noopener"><span lang="es">Pide tu revisión gratis</span><span lang="en">Get a free case review</span> <span class="arr" aria-hidden="true">↗</span></a>
       </div>
       <button id="menu-toggle" class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
         <svg class="nav__toggle-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6.5h14M3 13.5h14"/></svg>
@@ -63,148 +64,105 @@
   </header>
 
   <main id="top">
-    <section class="hero hero--split" data-enter aria-labelledby="hero-h">
-      <div class="wrap">
-        <div class="hero-text grid hero__grid">
-          <div class="hero__text span-5">
-            <div class="lang-suggest" data-suggest-lang="{{otherLang}}" lang="{{otherLang}}" hidden>
-              <p>{{suggestText}} <a href="{{otherHref}}" hreflang="{{otherLang}}">{{suggestCta}}</a></p>
-              <button type="button" class="lang-suggest-close" aria-label="{{suggestClose}}">
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
-              </button>
-            </div>
-            <h1 id="hero-h"><span lang="es">Gestoría migratoria para vivir en México</span><span lang="en">Mexico residency and visas for expats</span></h1>
-            <p class="hero__lead">
-              <span lang="es">Soy Anait Ceja. Reviso tu caso gratis, te digo qué trámite te corresponde y preparo tu expediente completo, en español o inglés.</span>
-              <span lang="en">I’m Anait Ceja. I review your case for free, tell you which process fits you and prepare your complete file, in English or Spanish.</span>
-            </p>
-            <div class="btn-row" id="hero-cta">
-              <a class="btn btn--primary" data-contact="whatsapp" href="{{whatsapp}}" target="_blank" rel="noopener"><span lang="es">Pide tu revisión gratis</span><span lang="en">Get a free case review</span></a>
-              <a class="btn btn--secondary" data-contact="email" href="{{mailto}}"><span lang="es">Envíame un correo</span><span lang="en">Send me an email</span></a>
-            </div>
+    <section class="hero ground-deep" data-enter aria-labelledby="hero-h">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <div class="lang-suggest" data-suggest-lang="{{otherLang}}" lang="{{otherLang}}" hidden>
+            <p>{{suggestText}} <a href="{{otherHref}}" hreflang="{{otherLang}}">{{suggestCta}}</a></p>
+            <button type="button" class="lang-suggest-close" aria-label="{{suggestClose}}">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+            </button>
           </div>
-          <div class="hero__media span-6 start-7">
-            <img src="{{base}}img/anait-895.webp" srcset="{{base}}img/anait-480.webp 480w, {{base}}img/anait-895.webp 895w" sizes="(min-width: 1024px) 45vw, 100vw" alt="{{altAnait}}" fetchpriority="high" decoding="async" width="895" height="1120">
-            <div class="ly-float">
-              <p class="ly-float__row"><span><span lang="es">Experiencia</span><span lang="en">Experience</span></span><span>2014–2022</span></p>
-              <p class="ly-float__title"><span lang="es">8 años en el Instituto Nacional de Migración</span><span lang="en">8 years at Mexico’s National Immigration Institute</span></p>
-            </div>
+          <h1 id="hero-h"><span lang="es">Tu trámite migratorio en México, sin vueltas</span><span lang="en">Your Mexico residency, without the runaround</span></h1>
+          <p class="hero__lead"><span lang="es">Soy Anait Ceja. Trabajé 8 años en el INM: reviso tu caso gratis y preparo tu expediente completo, en español o inglés.</span><span lang="en">I’m Anait Ceja. I worked 8 years at Mexico’s immigration institute: I review your case for free and prepare your complete file, in English or Spanish.</span></p>
+          <div class="btn-row" id="hero-cta">
+            <a class="btn btn--primary" data-contact="whatsapp" href="{{whatsapp}}" target="_blank" rel="noopener"><span lang="es">Pide tu revisión gratis</span><span lang="en">Get a free case review</span> <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn btn--outline" data-contact="email" href="{{mailto}}"><span lang="es">Envíame un correo</span><span lang="en">Send me an email</span></a>
           </div>
+          <dl class="stats">
+            <div><dt><span lang="es">8 años</span><span lang="en">8 years</span></dt><dd><span lang="es">en el INM</span><span lang="en">at the INM</span></dd></div>
+            <div><dt><span lang="es">Desde 2022</span><span lang="en">Since 2022</span></dt><dd><span lang="es">gestora independiente</span><span lang="en">independent consultant</span></dd></div>
+            <div><dt>ES · EN</dt><dd><span lang="es">en línea o en Hermosillo</span><span lang="en">online or in Hermosillo</span></dd></div>
+          </dl>
+        </div>
+        <div class="hero__media">
+          <svg class="seal" viewBox="0 0 150 150" aria-hidden="true">
+            <defs><path id="seal-path" d="M75,75 m-54,0 a54,54 0 1,1 108,0 a54,54 0 1,1 -108,0"/></defs>
+            <g class="seal__ring"><text><textPath href="#seal-path"><span lang="es">REVISIÓN GRATIS · ESPAÑOL E INGLÉS ·</span><span lang="en">FREE CASE REVIEW · ENGLISH & SPANISH ·</span></textPath></text></g>
+            <circle cx="75" cy="75" r="26" class="seal__dot"/>
+            <path d="M68 82l14-14M71 68h11v11" class="seal__arrow"/>
+          </svg>
+          <img src="{{base}}img/anait-895.webp" srcset="{{base}}img/anait-480.webp 480w, {{base}}img/anait-895.webp 895w" sizes="(min-width: 1024px) 40vw, 100vw" alt="{{altAnait}}" fetchpriority="high" decoding="async" width="895" height="1120">
         </div>
       </div>
     </section>
 
-    <section class="section ground-surface" id="servicios" aria-labelledby="servicios-h">
+    <section class="section" id="servicios" aria-labelledby="servicios-h">
       <div class="wrap">
         <div class="section-head">
           <p class="t-label"><span lang="es">Servicios</span><span lang="en">Services</span></p>
-          <h2 id="servicios-h"><span lang="es">Visas y residencia</span><span lang="en">Visas and residency</span></h2>
+          <h2 id="servicios-h"><span lang="es">¿Qué trámite necesitas?</span><span lang="en">Which process do you need?</span></h2>
           <p><span lang="es">Elige un trámite y pregúntame por WhatsApp.</span><span lang="en">Pick a service to ask me about it on WhatsApp.</span></p>
         </div>
-        <div class="grid fill services">
-          <ul class="rows span-5">
-            <li><a class="row-link" href="{{wa_visa}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Visa de residente temporal o permanente</span><span lang="en">Temporary or permanent resident visa</span></span>
-              <span class="rows__line"><span lang="es">Preparo tu solicitud para la cita en el consulado.</span><span lang="en">I prepare your application for the consulate visit.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-            <li><a class="row-link" href="{{wa_canje}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Canje de visa por tarjeta de residente</span><span lang="en">Visa exchange for a resident card</span></span>
-              <span class="rows__line"><span lang="es">Ante el INM, en los 30 días después de llegar.</span><span lang="en">At the INM, within 30 days of arriving in Mexico.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-            <li><a class="row-link" href="{{wa_renovacion}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Renovación de residencia temporal</span><span lang="en">Temporary residency renewal</span></span>
-              <span class="rows__line"><span lang="es">Renueva tu tarjeta a tiempo y sin contratiempos.</span><span lang="en">Renew your card on time and without setbacks.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-            <li><a class="row-link" href="{{wa_permanente}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Cambio a residencia permanente</span><span lang="en">Change to permanent residency</span></span>
-              <span class="rows__line"><span lang="es">Tras 4 años como residente temporal, o antes por familia.</span><span lang="en">After 4 years as a temporary resident, or sooner via family.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-            <li><a class="row-link" href="{{wa_familiar}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Residencia por vínculo familiar</span><span lang="en">Residency through family ties</span></span>
-              <span class="rows__line"><span lang="es">Para familiares de mexicanos o de residentes en México.</span><span lang="en">For relatives of Mexican citizens or residents.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-            <li><a class="row-link" href="{{wa_jubilados}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Jubilados y rentistas</span><span lang="en">Retirees and financially independent</span></span>
-              <span class="rows__line"><span lang="es">Residencia por ingresos o ahorros comprobables.</span><span lang="en">Residency through proven income or savings.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-          </ul>
-          <div class="frame frame--photo span-6 start-7">
-            <img src="{{base}}img/servicios-personas-1024.webp" srcset="{{base}}img/servicios-personas-640.webp 640w, {{base}}img/servicios-personas-1024.webp 1024w" sizes="(min-width: 1024px) 45vw, 100vw" alt="{{altPersonas}}" loading="lazy" decoding="async" width="1024" height="1024">
+        <div class="bento">
+          <div class="svc svc--green svc--tall">
+            <div class="svc__top"><span class="tag-num">01</span></div>
+            <h3><span lang="es">Visas y residencia</span><span lang="en">Visas and residency</span></h3>
+            <ul class="checks">
+              <li><a class="row-link" href="{{wa_visa}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Visa de residente temporal o permanente</span><span lang="en">Temporary or permanent resident visa</span></span></a></li>
+              <li><a class="row-link" href="{{wa_canje}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Canje de visa por tarjeta de residente</span><span lang="en">Visa exchange for a resident card</span></span></a></li>
+              <li><a class="row-link" href="{{wa_renovacion}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Renovación de residencia temporal</span><span lang="en">Temporary residency renewal</span></span></a></li>
+              <li><a class="row-link" href="{{wa_permanente}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Cambio a residencia permanente</span><span lang="en">Change to permanent residency</span></span></a></li>
+              <li><a class="row-link" href="{{wa_familiar}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Residencia por vínculo familiar</span><span lang="en">Residency through family ties</span></span></a></li>
+              <li><a class="row-link" href="{{wa_jubilados}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Jubilados y rentistas</span><span lang="en">Retirees and financially independent</span></span></a></li>
+            </ul>
+          </div>
+          <div class="svc svc--photo">
+            <img src="{{base}}img/servicios-personas-1024.webp" srcset="{{base}}img/servicios-personas-640.webp 640w, {{base}}img/servicios-personas-1024.webp 1024w" sizes="(min-width: 1024px) 30vw, 100vw" alt="{{altPersonas}}" loading="lazy" decoding="async" width="1024" height="1024">
+          </div>
+          <div class="svc ">
+            <div class="svc__top"><span class="tag-num">02</span></div>
+            <h3><span lang="es">Trabajo y empresas</span><span lang="en">Work and employers</span></h3>
+            <ul class="checks">
+              <li><a class="row-link" href="{{wa_trabajo}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Permiso para trabajar</span><span lang="en">Work permit</span></span></a></li>
+              <li><a class="row-link" href="{{wa_empleador}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Constancia de inscripción de empleador</span><span lang="en">Employer registration certificate</span></span></a></li>
+            </ul>
+          </div>
+          <div class="svc svc--sand">
+            <div class="svc__top"><span class="tag-num">03</span></div>
+            <h3><span lang="es">Regularización</span><span lang="en">Regularization</span></h3>
+            <ul class="checks">
+              <li><a class="row-link" href="{{wa_regularizacion}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Regularización migratoria</span><span lang="en">Immigration regularization</span></span></a></li>
+              <li><a class="row-link" href="{{wa_cambios}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Notificación de cambios</span><span lang="en">Notification of changes</span></span></a></li>
+            </ul>
+          </div>
+          <div class="svc ">
+            <div class="svc__top"><span class="tag-num">04</span></div>
+            <h3><span lang="es">Ciudadanía</span><span lang="en">Citizenship</span></h3>
+            <ul class="checks">
+              <li><a class="row-link" href="{{wa_naturalizacion}}" target="_blank" rel="noopener"><span class="rows__name"><span lang="es">Naturalización mexicana</span><span lang="en">Mexican citizenship</span></span></a></li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section ground-surface" id="trabajo" aria-labelledby="trabajo-h">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="t-label"><span lang="es">Servicios</span><span lang="en">Services</span></p>
-          <h2 id="trabajo-h"><span lang="es">Trabajo, regularización y ciudadanía</span><span lang="en">Work, regularization and citizenship</span></h2>
-          <p><span lang="es">Para ti o para tu empresa.</span><span lang="en">For you or for your company.</span></p>
+    <section class="section about ground-deep" id="sobre-mi" aria-labelledby="sobre-mi-h">
+      <div class="wrap about__grid">
+        <div class="about__media">
+          <img src="{{base}}img/servicios-trabajo-1024.webp" srcset="{{base}}img/servicios-trabajo-640.webp 640w, {{base}}img/servicios-trabajo-1024.webp 1024w" sizes="(min-width: 1024px) 45vw, 100vw" alt="{{altTrabajo}}" loading="lazy" decoding="async" width="1024" height="1024">
         </div>
-        <div class="grid fill services">
-          <ul class="rows span-5">
-            <li><a class="row-link" href="{{wa_trabajo}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Permiso para trabajar</span><span lang="en">Work permit</span></span>
-              <span class="rows__line"><span lang="es">Para residentes temporales con oferta de empleo.</span><span lang="en">For temporary residents with a job offer in Mexico.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-            <li><a class="row-link" href="{{wa_empleador}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Constancia de inscripción de empleador</span><span lang="en">Employer registration certificate</span></span>
-              <span class="rows__line"><span lang="es">Para empresas que quieren contratar a extranjeros.</span><span lang="en">For companies that want to hire foreign nationals.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-            <li><a class="row-link" href="{{wa_regularizacion}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Regularización migratoria</span><span lang="en">Immigration regularization</span></span>
-              <span class="rows__line"><span lang="es">Si tu estancia venció o necesitas regularizarte.</span><span lang="en">If your stay expired or you need to regularize.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-            <li><a class="row-link" href="{{wa_cambios}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Notificación de cambios</span><span lang="en">Notification of changes</span></span>
-              <span class="rows__line"><span lang="es">Avisa al INM de tu nuevo domicilio, empleo o estado civil.</span><span lang="en">Report a new address, job or marital status to the INM.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
-            <li><a class="row-link" href="{{wa_naturalizacion}}" target="_blank" rel="noopener">
-              <span class="rows__name"><span lang="es">Naturalización mexicana</span><span lang="en">Mexican citizenship</span></span>
-              <span class="rows__line"><span lang="es">Tu carta ante la Secretaría de Relaciones Exteriores.</span><span lang="en">Your certificate from Mexico’s Foreign Affairs Ministry.</span></span>
-              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
-            </a></li>
+        <div class="about__text">
+          <p class="t-label"><span lang="es">Sobre mí</span><span lang="en">About me</span></p>
+          <h2 id="sobre-mi-h"><span lang="es">Trabajé 8 años en el INM. Sé dónde se atoran los trámites.</span><span lang="en">I worked 8 years at the INM. I know where cases get stuck.</span></h2>
+          <p><span lang="es">Desde 2022 soy gestora migratoria independiente. Armo tu expediente completo desde el primer día, para que no tengas que regresar por un papel.</span><span lang="en">Since 2022 I’ve worked as an independent immigration consultant. I build your complete file from day one, so you never have to go back for a missing paper.</span></p>
+          <ul class="ticks">
+            <li><svg class="i-check" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg><span lang="es">Revisión de tu caso gratis</span><span lang="en">Free case review</span></li>
+            <li><svg class="i-check" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg><span lang="es">Cotización sin compromiso</span><span lang="en">No-obligation quote</span></li>
+            <li><svg class="i-check" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg><span lang="es">Atención en español e inglés</span><span lang="en">Help in English and Spanish</span></li>
+            <li><svg class="i-check" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg><span lang="es">En línea o en Hermosillo</span><span lang="en">Online or in Hermosillo</span></li>
           </ul>
-          <div class="frame frame--photo span-6 start-7">
-            <img src="{{base}}img/servicios-trabajo-1024.webp" srcset="{{base}}img/servicios-trabajo-640.webp 640w, {{base}}img/servicios-trabajo-1024.webp 1024w" sizes="(min-width: 1024px) 45vw, 100vw" alt="{{altTrabajo}}" loading="lazy" decoding="async" width="1024" height="1024">
-          </div>
         </div>
-      </div>
-    </section>
-
-    <section class="section statement ground-brand" id="sobre-mi" data-moment="word-highlight" aria-label="{{aboutLabel}}">
-      <div class="wrap">
-        <p class="t-label"><span lang="es">Sobre mí</span><span lang="en">About me</span></p>
-        <p class="mo-wh__text"><span lang="es">Trabajé 8 años en el Instituto Nacional de Migración. Sé qué documentos se piden, en qué paso se atoran los trámites y cómo armar un </span><span lang="en">I worked 8 years at Mexico’s National Immigration Institute. I know which documents are required, where cases get stuck and how to build a </span><strong><span lang="es">expediente completo</span><span lang="en">complete file</span></strong><span lang="es"> desde el primer día.</span><span lang="en"> from day one.</span></p>
-        <dl class="facts">
-          <div>
-            <dt><span lang="es">Cientos de casos</span><span lang="en">Hundreds of cases</span></dt>
-            <dd><span lang="es">de personas extranjeras atendidos en el INM</span><span lang="en">of foreign nationals handled at the INM</span></dd>
-          </div>
-          <div>
-            <dt><span lang="es">Desde 2022</span><span lang="en">Since 2022</span></dt>
-            <dd><span lang="es">gestora migratoria independiente</span><span lang="en">working independently</span></dd>
-          </div>
-          <div>
-            <dt>Hermosillo, Sonora</dt>
-            <dd><span lang="es">en persona, y en línea desde cualquier país</span><span lang="en">in person, and online from any country</span></dd>
-          </div>
-          <div>
-            <dt><span lang="es">Español e inglés</span><span lang="en">English and Spanish</span></dt>
-            <dd><span lang="es">durante todo tu trámite</span><span lang="en">for your whole process</span></dd>
-          </div>
-        </dl>
       </div>
     </section>
 
@@ -214,95 +172,73 @@
           <p class="t-label"><span lang="es">Proceso</span><span lang="en">Process</span></p>
           <h2 id="proceso-h"><span lang="es">Tu trámite en 3 pasos</span><span lang="en">Your case in 3 steps</span></h2>
         </div>
-        <ol class="grid steps">
-          <li class="card step span-4">
-            <span class="step-num" aria-hidden="true">1</span>
-            <h3><span lang="es">Me cuentas tu situación</span><span lang="en">You tell me your situation</span></h3>
-            <p><span lang="es">Por WhatsApp o correo, en español o inglés.</span><span lang="en">On WhatsApp or by email, in English or Spanish.</span></p>
-            <div class="panel"><img src="{{base}}img/paso-1-800.webp" srcset="{{base}}img/paso-1-480.webp 480w, {{base}}img/paso-1-800.webp 800w" sizes="(min-width: 1024px) 30vw, (min-width: 640px) 33vw, 100vw" alt="{{altPaso1}}" loading="lazy" decoding="async" width="800" height="600"></div>
-          </li>
-          <li class="card step span-4">
-            <span class="step-num" aria-hidden="true">2</span>
-            <h3><span lang="es">Reviso tu caso gratis</span><span lang="en">I review your case for free</span></h3>
-            <p><span lang="es">Te digo qué trámite te corresponde y te mando una cotización sin compromiso.</span><span lang="en">I tell you which process fits you and send a no-obligation quote.</span></p>
-            <div class="panel"><img src="{{base}}img/paso-2-800.webp" srcset="{{base}}img/paso-2-480.webp 480w, {{base}}img/paso-2-800.webp 800w" sizes="(min-width: 1024px) 30vw, (min-width: 640px) 33vw, 100vw" alt="{{altPaso2}}" loading="lazy" decoding="async" width="800" height="600"></div>
-          </li>
-          <li class="card step span-4">
-            <span class="step-num" aria-hidden="true">3</span>
-            <h3><span lang="es">Preparo tu expediente</span><span lang="en">I prepare your file</span></h3>
-            <p><span lang="es">Reunimos cada documento y te acompaño en línea hasta terminar el trámite.</span><span lang="en">We gather every document and I guide you online until the process is done.</span></p>
-            <div class="panel"><img src="{{base}}img/paso-3-800.webp" srcset="{{base}}img/paso-3-480.webp 480w, {{base}}img/paso-3-800.webp 800w" sizes="(min-width: 1024px) 30vw, (min-width: 640px) 33vw, 100vw" alt="{{altPaso3}}" loading="lazy" decoding="async" width="800" height="600"></div>
-          </li>
+        <ol class="timeline">
+          <li><span class="timeline__num" aria-hidden="true">1</span><h3><span lang="es">Me cuentas tu situación</span><span lang="en">You tell me your situation</span></h3><p><span lang="es">Por WhatsApp o correo, en español o inglés.</span><span lang="en">On WhatsApp or by email, in English or Spanish.</span></p></li>
+          <li><span class="timeline__num" aria-hidden="true">2</span><h3><span lang="es">Reviso tu caso gratis</span><span lang="en">I review your case for free</span></h3><p><span lang="es">Te digo qué trámite te corresponde y te mando una cotización sin compromiso.</span><span lang="en">I tell you which process fits you and send a no-obligation quote.</span></p></li>
+          <li><span class="timeline__num" aria-hidden="true">3</span><h3><span lang="es">Preparo tu expediente</span><span lang="en">I prepare your file</span></h3><p><span lang="es">Reunimos cada documento y te acompaño en línea hasta terminar el trámite.</span><span lang="en">We gather every document and I guide you online until the process is done.</span></p></li>
         </ol>
+        <img class="wide-photo" src="{{base}}img/paso-3-800.webp" srcset="{{base}}img/paso-3-480.webp 480w, {{base}}img/paso-3-800.webp 800w" sizes="100vw" alt="{{altPaso3}}" loading="lazy" decoding="async" width="800" height="600">
       </div>
     </section>
 
-    <section class="section section--faq ground-surface" id="preguntas" aria-labelledby="preguntas-h">
-      <div class="wrap grid">
-        <div class="span-5 faq-head">
+    <section class="cta-band ground-sand" aria-labelledby="cta-h">
+      <div class="wrap cta-band__row">
+        <h2 id="cta-h"><span lang="es">La revisión de tu caso es gratis. Escríbeme y te digo qué trámite te corresponde.</span><span lang="en">Your case review is free. Write to me and I’ll tell you which process fits you.</span></h2>
+        <a class="btn btn--primary" data-contact="whatsapp" href="{{whatsapp}}" target="_blank" rel="noopener"><span lang="es">Pide tu revisión gratis</span><span lang="en">Get a free case review</span> <span class="arr" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="preguntas" aria-labelledby="preguntas-h">
+      <div class="wrap faq-grid">
+        <div class="faq-head">
           <p class="t-label"><span lang="es">Preguntas</span><span lang="en">FAQ</span></p>
           <h2 id="preguntas-h"><span lang="es">Preguntas frecuentes</span><span lang="en">Common questions</span></h2>
           <p class="muted"><span lang="es">¿Tienes otra duda? Escríbeme y te respondo.</span><span lang="en">Another question? Write to me and I’ll answer.</span></p>
-          <a class="btn btn--secondary" data-contact="email" href="{{mailto}}"><span lang="es">Envíame un correo</span><span lang="en">Send me an email</span></a>
+          <a class="btn btn--outline" data-contact="email" href="{{mailto}}"><span lang="es">Envíame un correo</span><span lang="en">Send me an email</span></a>
         </div>
-        <div class="faq span-6 start-7">
-          <div class="faq__item">
-            <h3><span lang="es">¿Cuánto cuesta la revisión de mi caso?</span><span lang="en">How much does the case review cost?</span></h3>
+        <div class="faq">
+          <details class="faq__item">
+            <summary><h3><span lang="es">¿Cuánto cuesta la revisión de mi caso?</span><span lang="en">How much does the case review cost?</span></h3><span class="faq__plus" aria-hidden="true"></span></summary>
             <p><span lang="es">Nada. La revisión es gratuita y después te envío una cotización sin compromiso para tu trámite.</span><span lang="en">Nothing. The review is free, and then I send you a no-obligation quote for your process.</span></p>
-          </div>
-          <div class="faq__item">
-            <h3><span lang="es">¿Tengo que estar en Hermosillo?</span><span lang="en">Do I need to be in Hermosillo?</span></h3>
+          </details>
+          <details class="faq__item">
+            <summary><h3><span lang="es">¿Tengo que estar en Hermosillo?</span><span lang="en">Do I need to be in Hermosillo?</span></h3><span class="faq__plus" aria-hidden="true"></span></summary>
             <p><span lang="es">No. Te atiendo en línea desde cualquier parte de México o del mundo. Si vives en Hermosillo, también nos vemos en persona.</span><span lang="en">No. I work online with people anywhere in Mexico or abroad. If you live in Hermosillo, we can also meet in person.</span></p>
-          </div>
-          <div class="faq__item">
-            <h3><span lang="es">¿Eres abogada?</span><span lang="en">Are you a lawyer?</span></h3>
+          </details>
+          <details class="faq__item">
+            <summary><h3><span lang="es">¿Eres abogada?</span><span lang="en">Are you a lawyer?</span></h3><span class="faq__plus" aria-hidden="true"></span></summary>
             <p><span lang="es">No. Soy gestora migratoria, no un despacho de abogados: preparo tu expediente y te acompaño en cada paso del trámite.</span><span lang="en">No. I handle immigration paperwork and I’m not a law firm: I prepare your file and guide you through each step.</span></p>
-          </div>
-          <div class="faq__item">
-            <h3><span lang="es">¿Me puedes atender en inglés?</span><span lang="en">Can we work in Spanish too?</span></h3>
+          </details>
+          <details class="faq__item">
+            <summary><h3><span lang="es">¿Me puedes atender en inglés?</span><span lang="en">Can we work in Spanish too?</span></h3><span class="faq__plus" aria-hidden="true"></span></summary>
             <p><span lang="es">Sí. Te atiendo en español o en inglés, por WhatsApp o por correo.</span><span lang="en">Yes. I work in English or Spanish, on WhatsApp or by email.</span></p>
-          </div>
-          <div class="faq__item">
-            <h3><span lang="es">¿Cómo empiezo?</span><span lang="en">How do I get started?</span></h3>
+          </details>
+          <details class="faq__item">
+            <summary><h3><span lang="es">¿Cómo empiezo?</span><span lang="en">How do I get started?</span></h3><span class="faq__plus" aria-hidden="true"></span></summary>
             <p><span lang="es">Escríbeme con tu nacionalidad, dónde estás y qué quieres hacer en México. Si no sabes qué trámite necesitas, lo vemos juntos.</span><span lang="en">Message me with your nationality, where you are and what you want to do in Mexico. If you’re unsure which process fits, we work it out together.</span></p>
-          </div>
+          </details>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="closing" id="contacto" aria-labelledby="close-h">
-    <div class="wrap">
-      <div class="close__head">
-        <div class="section-head">
-          <h2 id="close-h"><span lang="es">Cuéntame tu caso</span><span lang="en">Tell me about your case</span></h2>
-          <p><span lang="es">La revisión es gratuita y la cotización, sin compromiso.</span><span lang="en">The review is free and the quote comes with no obligation.</span></p>
-        </div>
-        <a class="btn btn--primary" data-contact="whatsapp" href="{{whatsapp}}" target="_blank" rel="noopener"><span lang="es">Pide tu revisión gratis</span><span lang="en">Get a free case review</span></a>
+  <footer class="site-footer ground-deep" id="contacto">
+    <div class="wrap footer__row">
+      <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">A</span>Anait Ceja</a>
+      <nav class="footer__links" aria-label="{{footerLabel}}">
+        <a href="#servicios"><span lang="es">Servicios</span><span lang="en">Services</span></a>
+        <a href="#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a>
+        <a href="#proceso"><span lang="es">Proceso</span><span lang="en">Process</span></a>
+        <a href="#preguntas"><span lang="es">Preguntas</span><span lang="en">FAQ</span></a>
+      </nav>
+      <div class="footer__contact">
+        <a href="{{whatsappPlain}}" target="_blank" rel="noopener">WhatsApp +52 664 735 8258</a>
+        <a href="mailto:migratoriosmxs@gmail.com">migratoriosmxs@gmail.com</a>
       </div>
-      <div class="grid footer__cols">
-        <div class="footer__col span-6">
-          <h3><span lang="es">Secciones</span><span lang="en">Sections</span></h3>
-          <ul>
-            <li><a href="#servicios"><span lang="es">Servicios</span><span lang="en">Services</span></a></li>
-            <li><a href="#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a></li>
-            <li><a href="#proceso"><span lang="es">Proceso</span><span lang="en">Process</span></a></li>
-            <li><a href="#preguntas"><span lang="es">Preguntas</span><span lang="en">FAQ</span></a></li>
-          </ul>
-        </div>
-        <div class="footer__col span-6 start-7">
-          <h3><span lang="es">Contacto</span><span lang="en">Contact</span></h3>
-          <ul>
-            <li><a href="{{whatsappPlain}}" target="_blank" rel="noopener">WhatsApp +52 664 735 8258</a></li>
-            <li><a class="footer__email" href="mailto:migratoriosmxs@gmail.com">migratoriosmxs@gmail.com</a></li>
-            <li><span lang="es">Hermosillo, Sonora, y en línea</span><span lang="en">Hermosillo, Sonora, and online</span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer__legal">
-        <p>© <span id="year">2026</span> Anait Ceja · <span lang="es">Gestoría migratoria. No somos un despacho de abogados.</span><span lang="en">Immigration paperwork services. We are not a law firm.</span></p>
-        <a href="{{otherHref}}" hreflang="{{otherLang}}">{{switchLabel}}</a>
-      </div>
+    </div>
+    <div class="wrap footer__legal">
+      <p>© <span id="year">2026</span> Anait Ceja · <span lang="es">Gestoría migratoria. No somos un despacho de abogados.</span><span lang="en">Immigration paperwork services. We are not a law firm.</span></p>
+      <a href="{{otherHref}}" hreflang="{{otherLang}}">{{switchLabel}}</a>
     </div>
   </footer>
 
