@@ -80,6 +80,12 @@ const TEXT = {
     suggestText: "This page is available in English.",
     suggestCta: "View in English",
     suggestClose: "Close",
+    altAnait: "Anait Ceja, asesora migratoria, junto a una ventana",
+    altPersonas: "Una pareja desempaca cajas en su nueva casa en México",
+    altTrabajo: "Una persona firma un documento en un escritorio de madera",
+    altPaso1: "Una persona escribe un mensaje desde su celular en un café",
+    altPaso2: "Una persona revisa una lista junto a carpetas de documentos",
+    altPaso3: "Una persona en videollamada desde la mesa de su cocina",
   },
   en: {
     base: "../",
@@ -107,6 +113,12 @@ const TEXT = {
     suggestText: "Esta página está disponible en español.",
     suggestCta: "Ver en español",
     suggestClose: "Cerrar",
+    altAnait: "Anait Ceja, immigration consultant, by a window",
+    altPersonas: "A couple unpacking boxes in their new home in Mexico",
+    altTrabajo: "A person signing a document at a wooden desk",
+    altPaso1: "A person writing a message on their phone at a café",
+    altPaso2: "A person going through a checklist next to document folders",
+    altPaso3: "A person on a video call from their kitchen table",
   },
 };
 

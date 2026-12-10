@@ -13,7 +13,7 @@ Página de una sola sección para los servicios de gestoría migratoria de Anait
 | `styles.css` | Diseño; los colores están en variables al inicio (`:root`) |
 | `script.js` | Menú móvil, barra de WhatsApp, enlace del menú de la sección en pantalla y aviso de idioma |
 | `assets/moments/` | La frase de «Sobre mí» que se ilumina al pasar; copiada sin cambios de taste-skill (licencia MIT, ver `assets/moments/LICENSE`) |
-| `img/` | Imágenes: `banner-es/en.jpg` (vista previa al compartir, 1200 × 630) y `favicon.svg`. Las fotos de la página aún no están: ver abajo |
+| `img/` | Imágenes: `banner-es/en.jpg` (vista previa al compartir, 1200 × 630) y `favicon.svg`. y las fotos de la página en WebP (ver abajo) |
 
 ## Cómo hacer cambios
 
@@ -27,7 +27,7 @@ Reglas del archivo fuente: cada `<span lang>` debe contener solo texto (sin otra
 ## Cambios comunes
 
 - **WhatsApp o correo:** edita `WHATSAPP_NUMBER` y `EMAIL` al inicio de `build.js`, y el texto visible en la sección de contacto de `src/index.html` (busca `664 735 8258` y `migratoriosmxs`).
-- **Fotos:** en `src/index.html`, cada foto pendiente es un `<div class="slot">` con el nombre del archivo que espera (`anait`, `servicios-personas`, `servicios-trabajo`, `paso-1`, `paso-2`, `paso-3`). Los prompts para crearlas en Google Flow están en el documento de prompts. Guarda cada imagen en `img/` en formato WebP y cambia su `.slot` por un `<img>` con su texto alternativo en los dos idiomas.
+- **Fotos:** están en `img/` en WebP, cada una en dos anchos (`anait-480.webp`, `anait-895.webp`, …) para que el celular descargue la chica. Para cambiar una, reemplaza los dos archivos con el mismo nombre y medidas. Sus textos alternativos están en `build.js` (`altAnait`, `altPersonas`, …), en español e inglés.
 
 ## Ver la página en tu computadora
 

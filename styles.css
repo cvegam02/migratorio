@@ -327,10 +327,12 @@ main > .hero {
 @media (max-width: 1023px) {
   .hero__grid { display: flex; flex-direction: column; align-items: stretch; }
   .hero__media { height: auto; flex: 1 1 0; min-height: 200px; margin-top: var(--s-6); }
+  .hero__media > img { object-position: 50% 10%; }
 }
 @media (max-width: 639px) {
   main > .hero { height: auto; min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr; }
   .hero > .wrap { height: auto; }
+  .hero__media > img { object-position: 50% 0%; }
 }
 
 /* una tarjeta sobre la foto, abajo a la izquierda: un dato, opaca y plana */
@@ -355,13 +357,6 @@ main > .hero {
 .lang-suggest-close svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
 .hero__text > .lang-suggest + h1 { margin-top: var(--s-4); }
 
-/* espacio para una foto que aún no llega (ver el documento de prompts) */
-.slot {
-  position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: var(--s-1);
-  padding: var(--s-5); text-align: center; font-size: var(--t-small); color: var(--muted);
-  background: var(--surface); outline: 1px dashed var(--line-strong); outline-offset: -12px;
-}
-.slot__file { font-weight: 500; color: var(--ink); }
 
 /* ---------------------------------------------------------------- servicios: lista y foto */
 .frame { position: relative; overflow: hidden; border-radius: var(--r-lg); background: var(--surface); }
@@ -420,9 +415,15 @@ main > section > .wrap > .services.fill { flex: 1 0 auto; }
 }
 .step h3 { margin-top: var(--s-4); }
 .step > .panel { position: relative; inset: auto; margin-top: auto; aspect-ratio: 4 / 3; border-radius: var(--r-md); overflow: hidden; }
+.step > .panel > img { width: 100%; height: 100%; object-fit: cover; }
 .step > p { margin-bottom: var(--s-4); }
 @media (min-width: 640px) and (max-width: 1023px) {
-  .steps > .step { grid-column: auto / span 4; padding: var(--s-4); }
+  .steps > .step {
+    grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-auto-rows: min-content; column-gap: var(--s-5); align-content: start;
+  }
+  .steps > .step > :not(.panel) { grid-column: 1; }
+  .steps > .step > .panel { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; }
 }
 
 /* ---------------------------------------------------------------- preguntas: respuestas abiertas */
@@ -490,7 +491,7 @@ footer.closing > .wrap { display: grid; grid-template-rows: minmax(0, 1fr) auto;
   html.m-enter .hero[data-enter] .hero__text > * { animation: enter-rise 700ms var(--ease-enter) both; }
   html.m-enter .hero[data-enter] .hero__text > .hero__lead { animation-name: enter-fade; animation-duration: 520ms; animation-delay: 350ms; }
   html.m-enter .hero[data-enter] .hero__text > .btn-row { animation-name: enter-fade; animation-duration: 520ms; animation-delay: 410ms; }
-  html.m-enter .hero[data-enter] .hero__media > :is(img, .slot) { animation: enter-settle 1100ms var(--ease-enter) both; }
+  html.m-enter .hero[data-enter] .hero__media > img { animation: enter-settle 1100ms var(--ease-enter) both; }
   html.m-enter .hero[data-enter] .hero__media > .ly-float { animation: enter-fade 520ms var(--ease-enter) 470ms both; }
 }
 @keyframes enter-rise { from { opacity: 0; transform: translateY(24px); } }
@@ -505,7 +506,7 @@ footer.closing > .wrap { display: grid; grid-template-rows: minmax(0, 1fr) auto;
 
 /* ---------------------------------------------------------------- impresión */
 @media print {
-  .nav, .actionbar, .lang-suggest, .slot { display: none !important; }
+  .nav, .actionbar, .lang-suggest { display: none !important; }
   main > section, main > .hero, footer.closing { height: auto !important; min-height: 0 !important; padding: 24px 0 !important; }
   body, .ground-surface, .ground-inverse { background: #fff !important; color: #000 !important; }
   .mo-wh__text, .mo-wh__text * { color: #000 !important; }
