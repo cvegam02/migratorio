@@ -35,10 +35,10 @@ test("cada página declara su idioma", () => {
 });
 
 test("la página en español no trae textos en inglés y viceversa", () => {
-  assert.match(es, /Pide tu revisión gratis/);
+  assert.match(es, /Solicita tu revisión gratuita/);
   assert.doesNotMatch(es, /Get a free case review/);
   assert.match(en, /Get a free case review/);
-  assert.doesNotMatch(en, /Pide tu revisión gratis/);
+  assert.doesNotMatch(en, /Solicita tu revisión gratuita/);
 });
 
 test("no quedan marcas de idioma ni marcadores sin reemplazar", () => {
