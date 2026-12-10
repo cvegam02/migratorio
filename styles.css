@@ -332,7 +332,10 @@ main > .hero {
 @media (max-width: 639px) {
   main > .hero { height: auto; min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr; }
   .hero > .wrap { height: auto; }
-  .hero__media > img { object-position: 50% 0%; }
+  /* en celular la tarjeta va debajo de la foto, para que nunca tape la cara */
+  .hero__media { display: flex; flex-direction: column; gap: var(--s-3); overflow: visible; border-radius: 0; background: none; }
+  .hero__media > img { position: relative; inset: auto; flex: 1 1 0; height: auto; min-height: 220px; border-radius: var(--r-lg); object-position: 50% 15%; }
+  .hero__media > .ly-float { position: static; width: auto; }
 }
 
 /* una tarjeta sobre la foto, abajo a la izquierda: un dato, opaca y plana */
