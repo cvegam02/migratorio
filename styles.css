@@ -54,7 +54,7 @@
   --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
 
   /* escala de texto */
-  --t-label: 13px;
+  --t-label: 14px;
   --t-small: 14px;
   --t-body: 16px;
   --t-lead: 18px;
@@ -94,16 +94,22 @@
   --accent: var(--p-accent); --accent-ink: var(--p-accent-ink); --card: var(--p-bg);
   --action: var(--p-action); --action-ink: var(--p-action-ink);
 }
+/* la banda de marca: una sola en la página («Sobre mí») */
+.ground-brand {
+  --bg: #4b5944; --surface: #56654e; --ink: #f4f2ee; --muted: #d4dacb;
+  --accent: #e9d9a8; --accent-ink: #333231; --card: #56654e;
+  --action: #f4f2ee; --action-ink: #333231;
+}
 .ground-inverse {
   --bg: var(--p-inv-bg); --surface: var(--p-inv-surface); --ink: var(--p-inv-ink); --muted: var(--p-inv-muted);
   --accent: var(--p-inv-accent); --accent-ink: var(--p-inv-accent-ink); --card: var(--p-inv-surface);
   --action: var(--p-inv-action); --action-ink: var(--p-inv-action-ink);
 }
-:root, .ground-base, .ground-surface, .ground-inverse {
+:root, .ground-base, .ground-surface, .ground-brand, .ground-inverse {
   --line: color-mix(in oklab, var(--ink) 12%, transparent);
   --line-strong: color-mix(in oklab, var(--ink) 22%, transparent);
 }
-.ground-base, .ground-surface, .ground-inverse { background: var(--bg); color: var(--ink); }
+.ground-base, .ground-surface, .ground-brand, .ground-inverse { background: var(--bg); color: var(--ink); }
 
 /* ---------------------------------------------------------------- base */
 *, *::before, *::after { box-sizing: border-box; }
@@ -196,7 +202,7 @@ main > section > .wrap > .fill { flex: 1 1 0; min-height: 0; }
 
 /* el encabezado de una sección */
 .section-head { max-width: 760px; margin-bottom: var(--head-gap); display: grid; gap: var(--s-4); }
-.section-head p { font-size: var(--t-lead); line-height: 1.5; max-width: 60ch; }
+.section-head p:not(.t-label) { font-size: var(--t-lead); line-height: 1.5; max-width: 60ch; }
 
 /* ---------------------------------------------------------------- botones (un par, estilo tonal) */
 .btn {
@@ -396,14 +402,14 @@ main > section > .wrap > .services.fill { flex: 1 0 auto; }
 }
 
 /* ---------------------------------------------------------------- sobre mí: la frase que se ilumina */
-.statement > .wrap { display: flex; flex-direction: column; }
+.statement > .wrap { display: flex; flex-direction: column; justify-content: center; }
 .statement .t-label { margin-bottom: var(--s-5); }
 .mo-wh__text {
   font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--t-h2);
   line-height: 1.16; letter-spacing: var(--display-tracking); max-width: 960px; text-wrap: pretty;
 }
 .mo-wh__text strong { font-weight: inherit; color: var(--accent); }
-.facts { margin-top: auto; padding-top: var(--s-7); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5) var(--gutter); }
+.facts { margin-top: var(--s-8); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5) var(--gutter); }
 .facts > div { display: grid; gap: var(--s-1); align-content: start; padding-top: var(--s-4); border-top: 1px solid var(--line-strong); }
 .facts dt { font-weight: 500; }
 .facts :is(dt, dd) { text-wrap: pretty; }
