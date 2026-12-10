@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<!-- Plantilla de la imagen que aparece al compartir el enlace (1200 × 630). La usa tools/banner/make.js. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; }
+  body { background: #eeecea; color: #333231; font-family: "Onest", sans-serif; -webkit-font-smoothing: antialiased; }
+  .card { display: grid; grid-template-columns: 1fr 440px; width: 1200px; height: 630px; }
+  .text { display: flex; flex-direction: column; padding: 56px 64px 60px 72px; }
+  .logo { display: flex; align-items: center; gap: 12px; font: 500 30px/1 "Onest"; letter-spacing: -0.02em; }
+  .mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: #5c6b54; color: #fff; font: 500 22px/1 "Onest"; letter-spacing: 0; }
+  h1 { margin-top: 48px; font: 400 66px/1.04 "Onest"; letter-spacing: -0.04em; text-wrap: balance; }
+  .facts { margin-top: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .facts > div { border-top: 1px solid rgba(51, 50, 49, .22); padding-top: 14px; }
+  .facts b { display: block; font: 500 20px/1.25 "Onest"; letter-spacing: -0.01em; }
+  .facts span { display: block; margin-top: 4px; font: 400 17px/1.35 "Onest"; color: #625f5b; }
+  .photo { width: 440px; height: 630px; object-fit: cover; object-position: 50% 20%; display: block; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="text">
+      <div class="logo"><span class="mark">A</span>Anait Ceja</div>
+      <h1 id="h"></h1>
+      <div class="facts" id="f"></div>
+    </div>
+    <img class="photo" src="../../img/anait-895.webp" alt="">
+  </div>
+<script>
+  const lang = new URLSearchParams(location.search).get("lang") || "es";
+  const T = {
+    es: { h: "Gestoría migratoria para vivir en México", f: [["Revisión gratis", "y cotización sin compromiso"], ["8 años en el INM", "de 2014 a 2022"], ["Español e inglés", "en línea o en Hermosillo"]] },
+    en: { h: "Mexico residency and visas for expats", f: [["Free case review", "and a no-obligation quote"], ["8 years at the INM", "from 2014 to 2022"], ["English and Spanish", "online or in Hermosillo"]] }
+  }[lang];
+  document.documentElement.lang = lang;
+  document.getElementById("h").textContent = T.h;
+  document.getElementById("f").innerHTML = T.f.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+</script>
+</body>
+</html>

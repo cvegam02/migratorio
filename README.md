@@ -14,6 +14,7 @@ Página de una sola sección para los servicios de gestoría migratoria de Anait
 | `script.js` | Menú móvil, barra de WhatsApp, enlace del menú de la sección en pantalla y aviso de idioma |
 | `assets/moments/` | La frase de «Sobre mí» que se ilumina al pasar; copiada sin cambios de taste-skill (licencia MIT, ver `assets/moments/LICENSE`) |
 | `img/` | Imágenes: `banner-es/en.jpg` (vista previa al compartir, 1200 × 630) y `favicon.svg`. y las fotos de la página en WebP (ver abajo) |
+| `tools/banner/` | Plantilla y script de las imágenes para compartir. Si cambia la foto de Anait, corre `node tools/banner/make.js` (necesita Playwright) |
 
 ## Cómo hacer cambios
 
