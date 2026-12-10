@@ -9,6 +9,21 @@ const EMAIL = "migratoriosmxs@gmail.com";
 
 const PAGES = { es: "index.html", en: "en/index.html" };
 
+// Una clave por trámite, en el orden de SERVICES: cada fila de la lista abre WhatsApp con ese trámite.
+const SERVICE_KEYS = [
+  "visa",
+  "canje",
+  "renovacion",
+  "permanente",
+  "familiar",
+  "jubilados",
+  "naturalizacion",
+  "trabajo",
+  "empleador",
+  "regularizacion",
+  "cambios",
+];
+
 const SERVICES = {
   es: [
     "Visa de residente temporal o permanente",
@@ -48,16 +63,18 @@ const TEXT = {
       "Gestoría migratoria en línea para extranjeros que quieren vivir en México: visa de residente, canje y renovación de tarjeta, residencia temporal y permanente, regularización y naturalización. Revisión gratuita de tu caso.",
     ogTitle: "Anait Ceja · Gestoría Migratoria",
     ogDescription: "Desde tu primera visa hasta tu ciudadanía mexicana, te acompaño en cada paso. Revisión gratuita de tu caso.",
-    ogImage: `${SITE}img/banner-es.webp`,
+    ogImage: `${SITE}img/banner-es.jpg`,
     name: "Anait Ceja · Gestoría Migratoria",
     alternateName: "Anait Ceja · Mexico Expat Services",
     catalogName: "Trámites migratorios",
     whatsappMessage: "Hola Anait, me gustaría una revisión gratuita de mi caso migratorio.",
+    serviceMessage: "Hola Anait, quiero información sobre este trámite: {service}.",
     mailSubject: "Revisión gratuita de mi caso migratorio",
     navLabel: "Principal",
-    menuLabel: "Menú",
-    statsLabel: "Experiencia",
+    aboutLabel: "Sobre mí",
+    barLabel: "Contacto rápido",
     switchLabel: "English version",
+    otherName: "English",
     otherHref: "en/",
     otherLang: "en",
     suggestText: "This page is available in English.",
@@ -73,16 +90,18 @@ const TEXT = {
       "Online immigration services for expats moving to Mexico: resident visas, card exchange and renewal, temporary and permanent residency, regularization and Mexican citizenship. Free case review.",
     ogTitle: "Anait Ceja · Mexico Expat Services",
     ogDescription: "From your first visa to Mexican citizenship, I'm with you every step of the way. Free case review.",
-    ogImage: `${SITE}img/banner-en.webp`,
+    ogImage: `${SITE}img/banner-en.jpg`,
     name: "Anait Ceja · Mexico Expat Services",
     alternateName: "Anait Ceja · Gestoría Migratoria",
     catalogName: "Mexico immigration services",
     whatsappMessage: "Hi Anait, I'd like a free review of my immigration case.",
+    serviceMessage: "Hi Anait, I'd like information about this service: {service}.",
     mailSubject: "Free review of my immigration case",
     navLabel: "Main",
-    menuLabel: "Menu",
-    statsLabel: "Experience",
+    aboutLabel: "About me",
+    barLabel: "Quick contact",
     switchLabel: "Versión en español",
+    otherName: "Español",
     otherHref: "../",
     otherLang: "es",
     suggestText: "Esta página está disponible en español.",
@@ -136,18 +155,26 @@ function keepLanguage(html, lang) {
     .replace(/[ \t]+$/gm, "");
 }
 
+// Enlace de WhatsApp de cada trámite (wa_visa, wa_canje, ...), con el trámite ya escrito en el mensaje.
+function serviceLinks(lang) {
+  const t = TEXT[lang];
+  return Object.fromEntries(
+    SERVICE_KEYS.map((key, i) => [`wa_${key}`, whatsappUrl(WHATSAPP_NUMBER, t.serviceMessage.replace("{service}", SERVICES[lang][i]))])
+  );
+}
+
 function buildPage(source, lang) {
   const t = TEXT[lang];
   const values = {
     ...t,
+    ...serviceLinks(lang),
     lang,
     jsonld: JSON.stringify(structuredData(lang), null, 2),
     whatsapp: whatsappUrl(WHATSAPP_NUMBER, t.whatsappMessage),
+    whatsappPlain: `https://wa.me/${WHATSAPP_NUMBER.replace(/\D/g, "")}`,
     mailto: mailtoUrl(EMAIL, t.mailSubject),
-    esActive: lang === "es" ? ' class="is-active"' : "",
-    enActive: lang === "en" ? ' class="is-active"' : "",
   };
-  const raw = new Set(["jsonld", "esActive", "enActive"]);
+  const raw = new Set(["jsonld"]);
   const filled = source.replace(/\{\{(\w+)\}\}/g, (match, key) => {
     if (!(key in values)) throw new Error(`Marcador sin valor: ${match}`);
     return raw.has(key) ? values[key] : escapeAttr(values[key]);

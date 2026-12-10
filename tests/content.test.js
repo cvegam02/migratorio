@@ -33,18 +33,37 @@ test("el texto no insinúa acceso interno al INM", () => {
   assert.doesNotMatch(html, /from the inside/);
 });
 
-test("el contenido solo se oculta para animar si script.js corrió", () => {
-  assert.doesNotMatch(html, /classList\.add\("js"\)/, "el HTML no debe ocultar contenido por su cuenta");
-  assert.match(js, /classList\.add\("reveal-ready"\)/);
-  assert.match(css, /\.reveal-ready \[data-reveal\]/);
-  assert.doesNotMatch(css, /\.js \[data-reveal\]/);
+test("nada aparece al hacer scroll: el contenido se ve sin esperar a JavaScript", () => {
+  assert.doesNotMatch(html, /data-reveal/);
+  assert.doesNotMatch(css, /reveal-ready|is-visible/);
+  assert.doesNotMatch(js, /IntersectionObserver\([^)]*\)[\s\S]*is-visible/);
+});
+
+test("la entrada del hero solo corre en pantalla y sin movimiento reducido", () => {
+  const rules = css.split(/@media screen and \(prefers-reduced-motion: no-preference\)/);
+  assert.equal(rules.length, 2, "un solo bloque para la entrada");
+  assert.doesNotMatch(rules[0], /html\.m-enter/, "ninguna regla de entrada fuera de ese bloque");
+  assert.match(html, /<section class="hero[^"]*" data-enter/);
 });
 
 test("al imprimir se ve todo el contenido", () => {
-  assert.match(css, /@media print[\s\S]*\[data-reveal\][\s\S]*opacity:\s*1/);
+  assert.match(css, /@media print[\s\S]*main > section[^{]*\{[^}]*height: auto/);
 });
 
-test("el texto terracota pequeño cumple AA (4.5:1) sobre arena", () => {
-  const eyebrow = css.match(/\.eyebrow \{[^}]*color: var\((--[\w-]+)\)/)[1];
-  assert.ok(contrast(cssVar(eyebrow), cssVar("--color-sand")) >= 4.5);
+test("los colores del texto cumplen el contraste", () => {
+  const pairs = [
+    ["--p-ink", "--p-bg", 7],
+    ["--p-ink", "--p-surface", 7],
+    ["--p-muted", "--p-bg", 4.5],
+    ["--p-muted", "--p-surface", 4.5],
+    ["--p-action-ink", "--p-action", 4.5],
+    ["--p-action", "--p-bg", 4.5],
+    ["--p-inv-ink", "--p-inv-bg", 7],
+    ["--p-inv-muted", "--p-inv-bg", 4.5],
+    ["--p-inv-action-ink", "--p-inv-action", 4.5],
+  ];
+  for (const [text, ground, min] of pairs) {
+    const ratio = contrast(cssVar(text), cssVar(ground));
+    assert.ok(ratio >= min, `${text} sobre ${ground}: ${ratio.toFixed(2)} (mínimo ${min})`);
+  }
 });

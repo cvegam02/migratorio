@@ -30,15 +30,15 @@ test("mailtoUrl codifica el asunto", () => {
 });
 
 test("cada página declara su idioma", () => {
-  assert.match(es, /<html lang="es">/);
-  assert.match(en, /<html lang="en">/);
+  assert.match(es, /<html lang="es"[\s>]/);
+  assert.match(en, /<html lang="en"[\s>]/);
 });
 
 test("la página en español no trae textos en inglés y viceversa", () => {
-  assert.match(es, /Revisión gratuita por WhatsApp/);
-  assert.doesNotMatch(es, /Free review on WhatsApp/);
-  assert.match(en, /Free review on WhatsApp/);
-  assert.doesNotMatch(en, /Revisión gratuita por WhatsApp/);
+  assert.match(es, /Pide tu revisión gratis/);
+  assert.doesNotMatch(es, /Get a free case review/);
+  assert.match(en, /Get a free case review/);
+  assert.doesNotMatch(en, /Pide tu revisión gratis/);
 });
 
 test("no quedan marcas de idioma ni marcadores sin reemplazar", () => {
@@ -66,13 +66,26 @@ test("el botón de idioma enlaza a la otra página", () => {
 test("la página en inglés carga los archivos desde la carpeta de arriba", () => {
   assert.match(en, /href="\.\.\/styles\.css"/);
   assert.match(en, /src="\.\.\/script\.js"/);
-  assert.match(en, /src="\.\.\/img\/hero\.webp"/);
+  assert.match(en, /src="\.\.\/assets\/moments\/moments\.js"/);
+  assert.match(en, /href="\.\.\/img\/favicon\.svg"/);
   assert.match(es, /href="styles\.css"/);
+  assert.match(es, /src="assets\/moments\/moments\.js"/);
 });
 
 test("los enlaces de WhatsApp llevan el mensaje en el idioma de la página", () => {
   assert.match(es, /wa\.me\/526647358258\?text=Hola%20Anait/);
   assert.match(en, /wa\.me\/526647358258\?text=Hi%20Anait/);
+});
+
+test("cada trámite de la lista abre WhatsApp con ese trámite en el mensaje", () => {
+  for (const [html, greeting] of [[es, "Hola%20Anait"], [en, "Hi%20Anait"]]) {
+    const links = [...html.matchAll(/<a class="row-link" href="([^"]+)"/g)].map((m) => decodeURIComponent(m[1]));
+    assert.equal(links.length, 11);
+    assert.equal(new Set(links).size, 11, "cada fila lleva su propio mensaje");
+    links.forEach((link) => assert.ok(link.startsWith(`https://wa.me/526647358258?text=${decodeURIComponent(greeting)}`)));
+  }
+  assert.match(decodeURIComponent(es), /este trámite: Canje de visa por tarjeta de residente\./);
+  assert.match(decodeURIComponent(en), /this service: Visa exchange for resident card\./);
 });
 
 test("los datos estructurados van en el idioma de cada página", () => {

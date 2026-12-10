@@ -1,2 +1,8 @@
 # Documentos internos de diseño y planeación (no se publican)
 docs/
+
+# taste-skill (herramienta de diseño local; no se publica en el sitio)
+.claude/skills/
+skills-lock.json
+.taste-skill/
+shots/

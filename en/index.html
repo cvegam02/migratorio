@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="service" data-radius="soft" data-buttons="tonal">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mexico Residency &amp; Immigration Services for Expats | Anait Ceja</title>
   <meta name="description" content="Online immigration services for expats moving to Mexico: resident visas, card exchange and renewal, temporary and permanent residency, regularization and Mexican citizenship. Free case review.">
-  <meta name="theme-color" content="#1F4D3A">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#eeecea">
   <link rel="canonical" href="https://migratoriosmx.com/en/">
   <link rel="alternate" hreflang="es" href="https://migratoriosmx.com/">
   <link rel="alternate" hreflang="en" href="https://migratoriosmx.com/en/">
@@ -15,9 +17,9 @@
   <meta property="og:title" content="Anait Ceja · Mexico Expat Services">
   <meta property="og:description" content="From your first visa to Mexican citizenship, I'm with you every step of the way. Free case review.">
   <meta property="og:url" content="https://migratoriosmx.com/en/">
-  <meta property="og:image" content="https://migratoriosmx.com/img/banner-en.webp">
-  <meta property="og:image:width" content="1536">
-  <meta property="og:image:height" content="1024">
+  <meta property="og:image" content="https://migratoriosmx.com/img/banner-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
 {
@@ -27,7 +29,7 @@
   "alternateName": "Anait Ceja · Gestoría Migratoria",
   "description": "Online immigration services for expats moving to Mexico: resident visas, card exchange and renewal, temporary and permanent residency, regularization and Mexican citizenship. Free case review.",
   "url": "https://migratoriosmx.com/en/",
-  "image": "https://migratoriosmx.com/img/banner-en.webp",
+  "image": "https://migratoriosmx.com/img/banner-en.jpg",
   "logo": "https://migratoriosmx.com/img/favicon.svg",
   "telephone": "+52 664 735 8258",
   "email": "migratoriosmxs@gmail.com",
@@ -137,300 +139,309 @@
   <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&amp;display=swap">
   <link rel="stylesheet" href="../styles.css">
-  <link rel="preload" as="image" href="../img/hero.webp" fetchpriority="high">
+  <!-- La entrada del hero: el título y los botones esperan un instante y suben una sola vez. -->
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <link rel="modulepreload" href="../assets/moments/moments.js">
+  <link rel="modulepreload" href="../assets/moments/lib.js">
+  <link rel="modulepreload" href="../assets/moments/word-highlight/moment.js">
   <script src="../script.js" defer></script>
+  <script type="module" src="../assets/moments/moments.js"></script>
 </head>
 <body>
-  <!-- Íconos: Phosphor Icons (duotone), licencia MIT — https://phosphoricons.com -->
-  <svg class="icon-sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-globe" viewBox="0 0 256 256"><path d="M213.09,172.48a96,96,0,0,1-80.41,51.41l3.17-16.44a8,8,0,0,0-2-6.95l-19.74-20.33a8,8,0,0,1-1.44-8.69l13.7-30.74a8,8,0,0,1,8.38-4.67l22.82,3.08a8.11,8.11,0,0,1,3.12,1.11ZM116.71,95,129,88.24a7.46,7.46,0,0,0,1.5-1.07l26.91-24.33A8,8,0,0,0,159,53l-10.5-18.81A96.62,96.62,0,0,0,128,32,95.61,95.61,0,0,0,67.78,53.23L56,81.08A8,8,0,0,0,55.88,87l11.5,30.67a8,8,0,0,0,5.81,5l2.69.58L89.2,100a8,8,0,0,1,6.94-4h16.71A7.9,7.9,0,0,0,116.71,95Z" opacity="0.2"/><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm88,104a87.62,87.62,0,0,1-6.4,32.94l-44.7-27.49a15.92,15.92,0,0,0-6.24-2.23l-22.82-3.08a16.11,16.11,0,0,0-16,7.86h-8.72l-3.8-7.86a15.91,15.91,0,0,0-11-8.67l-8-1.73L96.14,104h16.71a16.06,16.06,0,0,0,7.73-2l12.25-6.76a16.62,16.62,0,0,0,3-2.14l26.91-24.34A15.93,15.93,0,0,0,166,49.1l-.36-.65A88.11,88.11,0,0,1,216,128ZM143.31,41.34,152,56.9,125.09,81.24,112.85,88H96.14a16,16,0,0,0-13.88,8l-8.73,15.23L63.38,84.19,74.32,58.32a87.87,87.87,0,0,1,69-17ZM40,128a87.53,87.53,0,0,1,8.54-37.8l11.34,30.27a16,16,0,0,0,11.62,10l21.43,4.61L96.74,143a16.09,16.09,0,0,0,14.4,9h1.48l-7.23,16.23a16,16,0,0,0,2.86,17.37l.14.14L128,205.94l-1.94,10A88.11,88.11,0,0,1,40,128Zm102.58,86.78,1.13-5.81a16.09,16.09,0,0,0-4-13.9,1.85,1.85,0,0,1-.14-.14L120,174.74,133.7,144l22.82,3.08,45.72,28.12A88.18,88.18,0,0,1,142.58,214.78Z"/></symbol>
-    <symbol id="i-card" viewBox="0 0 256 256"><path d="M216,48H40a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H216a8,8,0,0,0,8-8V56A8,8,0,0,0,216,48ZM96,144a24,24,0,1,1,24-24A24,24,0,0,1,96,144Z" opacity="0.2"/><path d="M200,112a8,8,0,0,1-8,8H152a8,8,0,0,1,0-16h40A8,8,0,0,1,200,112Zm-8,24H152a8,8,0,0,0,0,16h40a8,8,0,0,0,0-16Zm40-80V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56ZM216,200V56H40V200H216Zm-80.26-34a8,8,0,1,1-15.5,4c-2.63-10.26-13.06-18-24.25-18s-21.61,7.74-24.25,18a8,8,0,1,1-15.5-4,39.84,39.84,0,0,1,17.19-23.34,32,32,0,1,1,45.12,0A39.76,39.76,0,0,1,135.75,166ZM96,136a16,16,0,1,0-16-16A16,16,0,0,0,96,136Z"/></symbol>
-    <symbol id="i-refresh" viewBox="0 0 256 256"><path d="M216,128a88,88,0,1,1-88-88A88,88,0,0,1,216,128Z" opacity="0.2"/><path d="M224,48V96a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h28.69L182.06,73.37a79.56,79.56,0,0,0-56.13-23.43h-.45A79.52,79.52,0,0,0,69.59,72.71,8,8,0,0,1,58.41,61.27a96,96,0,0,1,135,.79L208,76.69V48a8,8,0,0,1,16,0ZM186.41,183.29a80,80,0,0,1-112.47-.66L59.31,168H88a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8v48a8,8,0,0,0,16,0V179.31l14.63,14.63A95.43,95.43,0,0,0,130,222.06h.53a95.36,95.36,0,0,0,67.07-27.33,8,8,0,0,0-11.18-11.44Z"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 256 256"><path d="M216,56v56c0,96-88,120-88,120S40,208,40,112V56a8,8,0,0,1,8-8H208A8,8,0,0,1,216,56Z" opacity="0.2"/><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></symbol>
-    <symbol id="i-users" viewBox="0 0 256 256"><path d="M168,144a40,40,0,1,1-40-40A40,40,0,0,1,168,144ZM64,56A32,32,0,1,0,96,88,32,32,0,0,0,64,56Zm128,0a32,32,0,1,0,32,32A32,32,0,0,0,192,56Z" opacity="0.2"/><path d="M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1,0-16,24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.85,8,57,57,0,0,0-98.15,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 256 256"><path d="M192,144a64.33,64.33,0,0,1-2,16H66a64,64,0,1,1,126-16Z" opacity="0.2"/><path d="M240,152H199.55a73.54,73.54,0,0,0,.45-8,72,72,0,0,0-144,0,73.54,73.54,0,0,0,.45,8H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM72,144a56,56,0,1,1,111.41,8H72.59A56.13,56.13,0,0,1,72,144Zm144,56a8,8,0,0,1-8,8H48a8,8,0,0,1,0-16H208A8,8,0,0,1,216,200ZM72.84,43.58a8,8,0,0,1,14.32-7.16l8,16a8,8,0,0,1-14.32,7.16Zm-56,48.84a8,8,0,0,1,10.74-3.57l16,8a8,8,0,0,1-7.16,14.31l-16-8A8,8,0,0,1,16.84,92.42Zm192,15.16a8,8,0,0,1,3.58-10.73l16-8a8,8,0,1,1,7.16,14.31l-16,8a8,8,0,0,1-10.74-3.58Zm-48-55.16,8-16a8,8,0,0,1,14.32,7.16l-8,16a8,8,0,1,1-14.32-7.16Z"/></symbol>
-    <symbol id="i-award" viewBox="0 0 256 256"><path d="M224,56V90.06h0a44,44,0,1,0-56,67.88h0V192H40a8,8,0,0,1-8-8V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z" opacity="0.2"/><path d="M128,136a8,8,0,0,1-8,8H72a8,8,0,0,1,0-16h48A8,8,0,0,1,128,136Zm-8-40H72a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm112,65.47V224A8,8,0,0,1,220,231l-24-13.74L172,231A8,8,0,0,1,160,224V200H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216a16,16,0,0,1,16,16V86.53a51.88,51.88,0,0,1,0,74.94ZM160,184V161.47A52,52,0,0,1,216,76V56H40V184Zm56-12a51.88,51.88,0,0,1-40,0v38.22l16-9.16a8,8,0,0,1,7.94,0l16,9.16Zm16-48a36,36,0,1,0-36,36A36,36,0,0,0,232,124Z"/></symbol>
-    <symbol id="i-briefcase" viewBox="0 0 256 256"><path d="M224,118.31V200a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V118.31h0A191.14,191.14,0,0,0,128,144,191.08,191.08,0,0,0,224,118.31Z" opacity="0.2"/><path d="M104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112ZM232,72V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V72A16,16,0,0,1,40,56H80V48a24,24,0,0,1,24-24h48a24,24,0,0,1,24,24v8h40A16,16,0,0,1,232,72ZM96,56h64V48a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8ZM40,72v41.62A184.07,184.07,0,0,0,128,136a184,184,0,0,0,88-22.39V72ZM216,200V131.63A200.25,200.25,0,0,1,128,152a200.19,200.19,0,0,1-88-20.36V200H216Z"/></symbol>
-    <symbol id="i-building" viewBox="0 0 256 256"><path d="M136,32V216H40V85.35a8,8,0,0,1,3.56-6.66l80-53.33A8,8,0,0,1,136,32Z" opacity="0.2"/><path d="M240,208H224V96a16,16,0,0,0-16-16H144V32a16,16,0,0,0-24.88-13.32L39.12,72A16,16,0,0,0,32,85.34V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM208,96V208H144V96ZM48,85.34,128,32V208H48ZM112,112v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm-32,0v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm0,56v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm32,0v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Z"/></symbol>
-    <symbol id="i-file-check" viewBox="0 0 256 256"><path d="M208,48V216a8,8,0,0,1-8,8H56a8,8,0,0,1-8-8V48a8,8,0,0,1,8-8H96a39.83,39.83,0,0,0-8,24v8h80V64a39.83,39.83,0,0,0-8-24h40A8,8,0,0,1,208,48Z" opacity="0.2"/><path d="M168,152a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,152Zm-8-40H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm56-64V216a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V48A16,16,0,0,1,56,32H92.26a47.92,47.92,0,0,1,71.48,0H200A16,16,0,0,1,216,48ZM96,64h64a32,32,0,0,0-64,0ZM200,48H173.25A47.93,47.93,0,0,1,176,64v8a8,8,0,0,1-8,8H88a8,8,0,0,1-8-8V64a47.93,47.93,0,0,1,2.75-16H56V216H200Z"/></symbol>
-    <symbol id="i-pen" viewBox="0 0 256 256"><path d="M200,88l-72,72H96V128l72-72Z" opacity="0.2"/><path d="M229.66,58.34l-32-32a8,8,0,0,0-11.32,0l-96,96A8,8,0,0,0,88,128v32a8,8,0,0,0,8,8h32a8,8,0,0,0,5.66-2.34l96-96A8,8,0,0,0,229.66,58.34ZM124.69,152H104V131.31l64-64L188.69,88ZM200,76.69,179.31,56,192,43.31,212.69,64ZM224,128v80a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V48A16,16,0,0,1,48,32h80a8,8,0,0,1,0,16H48V208H208V128a8,8,0,0,1,16,0Z"/></symbol>
-    <symbol id="i-chat" viewBox="0 0 256 256"><path d="M224,128A96,96,0,0,1,79.93,211.11h0L42.54,223.58a8,8,0,0,1-10.12-10.12l12.47-37.39h0A96,96,0,1,1,224,128Z" opacity="0.2"/><path d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-4-1.08,7.85,7.85,0,0,0-2.53.42L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Zm40-104a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,112Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,144Z"/></symbol>
-    <symbol id="i-whatsapp" viewBox="0 0 256 256"><path d="M128,32A96,96,0,0,0,44.89,176.07L32.42,213.46a8,8,0,0,0,10.12,10.12l37.39-12.47A96,96,0,1,0,128,32Zm24,152a80,80,0,0,1-80-80,32,32,0,0,1,32-32l16,32-12.32,18.47a48.19,48.19,0,0,0,25.85,25.85L152,136l32,16A32,32,0,0,1,152,184Z" opacity="0.2"/><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.62-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 256 256"><path d="M224,56l-96,88L32,56Z" opacity="0.2"/><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 256 256"><path d="M128,24a80,80,0,0,0-80,80c0,72,80,128,80,128s80-56,80-128A80,80,0,0,0,128,24Zm0,112a32,32,0,1,1,32-32A32,32,0,0,1,128,136Z" opacity="0.2"/><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol>
-    <symbol id="i-laptop" viewBox="0 0 256 256"><path d="M216,72V176H40V72A16,16,0,0,1,56,56H200A16,16,0,0,1,216,72Z" opacity="0.2"/><path d="M232,168h-8V72a24,24,0,0,0-24-24H56A24,24,0,0,0,32,72v96H24a8,8,0,0,0-8,8v16a24,24,0,0,0,24,24H216a24,24,0,0,0,24-24V176A8,8,0,0,0,232,168ZM48,72a8,8,0,0,1,8-8H200a8,8,0,0,1,8,8v96H48ZM224,192a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8v-8H224ZM152,88a8,8,0,0,1-8,8H112a8,8,0,0,1,0-16h32A8,8,0,0,1,152,88Z"/></symbol>
-    <symbol id="i-search" viewBox="0 0 256 256"><path d="M192,112a80,80,0,1,1-80-80A80,80,0,0,1,192,112Z" opacity="0.2"/><path d="M229.66,218.34,179.6,168.28a88.21,88.21,0,1,0-11.32,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol>
-    <symbol id="i-close" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 256 256"><path d="M216,64V192H40V64Z" opacity="0.2"/><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol>
-  </svg>
-
-  <div class="lang-suggest" data-suggest-lang="es" lang="es" hidden>
-    <div class="container lang-suggest-inner">
-      <p>Esta página está disponible en español. <a href="../" hreflang="es">Ver en español</a></p>
-      <button type="button" class="lang-suggest-close" aria-label="Cerrar">
-        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+  <!-- Diseño revisado con taste-skill: servicio · hero split · paleta three-stones · Onest · radio soft · menú centrado · pie oscuro · cierre con el nombre · botones tonal · inicial A · momento word-highlight -->
+  <header class="nav nav--centre">
+    <div class="wrap nav__bar">
+      <a class="skip-link" href="#top">Skip to content</a>
+      <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">A</span>Anait Ceja</a>
+      <nav class="nav__links" id="mobile-menu" aria-label="Main">
+        <a class="nav__link" href="#servicios">Services</a>
+        <a class="nav__link" href="#sobre-mi">About</a>
+        <a class="nav__link" href="#proceso">Process</a>
+        <a class="nav__link" href="#preguntas">FAQ</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="lang-toggle" href="../" hreflang="es" aria-label="Versión en español">Español</a>
+        <a class="btn btn--primary" data-contact="whatsapp" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20a%20free%20review%20of%20my%20immigration%20case." target="_blank" rel="noopener">Get a free case review</a>
+      </div>
+      <button id="menu-toggle" class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="nav__toggle-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6.5h14M3 13.5h14"/></svg>
+        <span class="sr-only">Menu</span>
       </button>
     </div>
-  </div>
-
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio">
-        <span class="brand-name">Anait Ceja</span>
-        <span class="brand-tag">Mexico Expat Services</span>
-      </a>
-      <nav class="main-nav" aria-label="Main">
-        <a href="#servicios">Services</a>
-        <a href="#como-funciona">How it works</a>
-        <a href="#sobre-mi">About me</a>
-        <a href="#contacto">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <a class="lang-toggle" href="../" hreflang="es" aria-label="Versión en español">
-          <span>ES</span>
-          <span class="is-active">EN</span>
-        </a>
-        <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
-          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
-          <span class="visually-hidden">Menu</span>
-        </button>
-      </div>
-    </div>
-    <nav id="mobile-menu" class="mobile-menu" aria-label="Menu" hidden>
-      <a href="#servicios">Services</a>
-      <a href="#como-funciona">How it works</a>
-      <a href="#sobre-mi">About me</a>
-      <a href="#contacto">Contact</a>
-    </nav>
   </header>
 
-  <main id="main">
-    <section id="inicio" class="hero">
-      <img class="hero-image" src="../img/hero.webp" width="2048" height="1152" alt="" fetchpriority="high">
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <p class="eyebrow" data-reveal>100% online service · English &amp; Spanish</p>
-          <h1 data-reveal style="--i:1">
-            I'll guide you through your Mexico residency and immigration process
-          </h1>
-          <p class="lead" data-reveal style="--i:2">
-            Free case review and a no-obligation quote. 8 years of experience at Mexico's National Immigration Institute.
-          </p>
-          <div id="hero-cta" class="cta-row" data-reveal style="--i:3">
-            <a class="btn btn-primary" data-contact="whatsapp" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20a%20free%20review%20of%20my%20immigration%20case." target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-              Free review on WhatsApp
-            </a>
-            <a class="btn btn-secondary" data-contact="email" href="mailto:migratoriosmxs@gmail.com?subject=Free%20review%20of%20my%20immigration%20case">
-              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
-              Email me
-            </a>
+  <main id="top">
+    <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+      <div class="wrap">
+        <div class="hero-text grid hero__grid">
+          <div class="hero__text span-5">
+            <div class="lang-suggest" data-suggest-lang="es" lang="es" hidden>
+              <p>Esta página está disponible en español. <a href="../" hreflang="es">Ver en español</a></p>
+              <button type="button" class="lang-suggest-close" aria-label="Cerrar">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+              </button>
+            </div>
+            <h1 id="hero-h">Mexico residency and visas for expats</h1>
+            <p class="hero__lead">
+              I’m Anait Ceja. I review your case for free, tell you which process fits you and prepare your complete file, in English or Spanish.
+            </p>
+            <div class="btn-row" id="hero-cta">
+              <a class="btn btn--primary" data-contact="whatsapp" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20a%20free%20review%20of%20my%20immigration%20case." target="_blank" rel="noopener">Get a free case review</a>
+              <a class="btn btn--secondary" data-contact="email" href="mailto:migratoriosmxs@gmail.com?subject=Free%20review%20of%20my%20immigration%20case">Send me an email</a>
+            </div>
+          </div>
+          <div class="hero__media span-6 start-7">
+            <!-- Imagen pendiente: img/anait (retrato real de Anait, 4:5). Ver el documento de prompts. -->
+            <div class="slot" aria-hidden="true">
+              <span class="slot__file">anait · 4:5</span>
+              <span>Portrait of Anait</span>
+            </div>
+            <div class="ly-float">
+              <p class="ly-float__row"><span>Experience</span><span>2014–2022</span></p>
+              <p class="ly-float__title">8 years at Mexico’s National Immigration Institute</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="stats" aria-label="Experience">
-      <div class="container stats-grid">
-        <div class="stat" data-reveal>
-          <p class="stat-number"><span data-count="8">8</span></p>
-          <p class="stat-label">years at Mexico's National Immigration Institute</p>
+    <section class="section" id="servicios" aria-labelledby="servicios-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="servicios-h">Visas and residency</h2>
+          <p>Pick a service to ask me about it on WhatsApp.</p>
         </div>
-        <div class="stat" data-reveal style="--i:1">
-          <p class="stat-number">Hundreds</p>
-          <p class="stat-label">of foreigners' cases handled</p>
-        </div>
-        <div class="stat" data-reveal style="--i:2">
-          <p class="stat-number"><span data-count="100">100</span>%</p>
-          <p class="stat-label">online, from any country</p>
+        <div class="grid fill services">
+          <ul class="rows span-5">
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Temporary%20or%20permanent%20resident%20visa." target="_blank" rel="noopener">
+              <span class="rows__name">Temporary or permanent resident visa</span>
+              <span class="rows__line">I prepare your application for the consulate visit.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Visa%20exchange%20for%20resident%20card." target="_blank" rel="noopener">
+              <span class="rows__name">Visa exchange for a resident card</span>
+              <span class="rows__line">At the INM, within 30 days of arriving in Mexico.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Temporary%20residency%20renewal." target="_blank" rel="noopener">
+              <span class="rows__name">Temporary residency renewal</span>
+              <span class="rows__line">Renew your card on time and without setbacks.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Change%20to%20permanent%20residency." target="_blank" rel="noopener">
+              <span class="rows__name">Change to permanent residency</span>
+              <span class="rows__line">After 4 years as a temporary resident, or sooner via family.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Residency%20through%20family%20ties." target="_blank" rel="noopener">
+              <span class="rows__name">Residency through family ties</span>
+              <span class="rows__line">For relatives of Mexican citizens or residents.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Residency%20for%20retirees%20and%20financially%20independent." target="_blank" rel="noopener">
+              <span class="rows__name">Retirees and financially independent</span>
+              <span class="rows__line">Residency through proven income or savings.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+          </ul>
+          <div class="frame frame--photo span-6 start-7">
+            <!-- Imagen pendiente: img/servicios-personas (1:1). -->
+            <div class="slot" aria-hidden="true">
+              <span class="slot__file">servicios-personas · 1:1</span>
+              <span>Moving in</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="servicios" class="section">
-      <div class="container">
-        <header class="section-header" data-reveal>
-          <p class="eyebrow">Services</p>
-          <h2>Mexico immigration services I handle for you</h2>
-          <p class="section-intro">From your first visa to Mexican citizenship: I prepare your file, explain every step and stay with you until the end.</p>
-        </header>
-
-        <div class="service-group">
-          <h3 class="group-title" data-reveal>Individuals &amp; families</h3>
-          <ul class="cards">
-            <li class="card" data-reveal>
-              <svg class="card-icon" aria-hidden="true"><use href="#i-globe"/></svg>
-              <h4>Temporary or permanent resident visa</h4>
-              <p>I prepare your application and documents for your appointment at the Mexican consulate.</p>
-            </li>
-            <li class="card" data-reveal style="--i:1">
-              <svg class="card-icon" aria-hidden="true"><use href="#i-card"/></svg>
-              <h4>Visa exchange for resident card</h4>
-              <p>The INM process you must complete within 30 days of arriving in Mexico.</p>
-            </li>
-            <li class="card" data-reveal style="--i:2">
-              <svg class="card-icon" aria-hidden="true"><use href="#i-refresh"/></svg>
-              <h4>Temporary residency renewal</h4>
-              <p>Renew your card on time and without setbacks.</p>
-            </li>
-            <li class="card" data-reveal style="--i:3">
-              <svg class="card-icon" aria-hidden="true"><use href="#i-shield"/></svg>
-              <h4>Change to permanent residency</h4>
-              <p>After 4 years as a temporary resident, or sooner through family ties.</p>
-            </li>
-            <li class="card" data-reveal>
-              <svg class="card-icon" aria-hidden="true"><use href="#i-users"/></svg>
-              <h4>Residency through family ties</h4>
-              <p>For spouses, children and relatives of Mexican citizens or residents.</p>
-            </li>
-            <li class="card" data-reveal style="--i:1">
-              <svg class="card-icon" aria-hidden="true"><use href="#i-sun"/></svg>
-              <h4>Retirees &amp; financially independent</h4>
-              <p>Residency through economic solvency: proven income or savings.</p>
-            </li>
-            <li class="card" data-reveal style="--i:2">
-              <svg class="card-icon" aria-hidden="true"><use href="#i-award"/></svg>
-              <h4>Mexican citizenship</h4>
-              <p>Your naturalization certificate with the Ministry of Foreign Affairs (SRE).</p>
-            </li>
-          </ul>
+    <section class="section" id="trabajo" aria-labelledby="trabajo-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="trabajo-h">Work, regularization and citizenship</h2>
+          <p>For you or for your company.</p>
         </div>
-
-        <div class="service-group">
-          <h3 class="group-title" data-reveal>Work &amp; business</h3>
-          <ul class="cards">
-            <li class="card" data-reveal>
-              <svg class="card-icon" aria-hidden="true"><use href="#i-briefcase"/></svg>
-              <h4>Work permit</h4>
-              <p>For temporary residents with a job offer in Mexico.</p>
-            </li>
-            <li class="card" data-reveal style="--i:1">
-              <svg class="card-icon" aria-hidden="true"><use href="#i-building"/></svg>
-              <h4>Employer registration certificate</h4>
-              <p>For companies that want to hire foreign nationals.</p>
-            </li>
+        <div class="grid fill services">
+          <ul class="rows span-5">
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Work%20permit." target="_blank" rel="noopener">
+              <span class="rows__name">Work permit</span>
+              <span class="rows__line">For temporary residents with a job offer in Mexico.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Employer%20registration%20certificate." target="_blank" rel="noopener">
+              <span class="rows__name">Employer registration certificate</span>
+              <span class="rows__line">For companies that want to hire foreign nationals.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Immigration%20regularization." target="_blank" rel="noopener">
+              <span class="rows__name">Immigration regularization</span>
+              <span class="rows__line">If your stay expired or you need to regularize.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Notification%20of%20changes%20to%20the%20INM." target="_blank" rel="noopener">
+              <span class="rows__name">Notification of changes</span>
+              <span class="rows__line">Report a new address, job or marital status to the INM.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
+            <li><a class="row-link" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20information%20about%20this%20service%3A%20Mexican%20citizenship%20(naturalization)." target="_blank" rel="noopener">
+              <span class="rows__name">Mexican citizenship</span>
+              <span class="rows__line">Your certificate from Mexico’s Foreign Affairs Ministry.</span>
+              <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8M4.5 2.5 8 6l-3.5 3.5"/></svg>
+            </a></li>
           </ul>
-        </div>
-
-        <div class="service-group">
-          <h3 class="group-title" data-reveal>Follow-up &amp; regularization</h3>
-          <ul class="cards">
-            <li class="card" data-reveal>
-              <svg class="card-icon" aria-hidden="true"><use href="#i-file-check"/></svg>
-              <h4>Immigration regularization</h4>
-              <p>If your stay expired or you need to regularize through family unity or humanitarian grounds.</p>
-            </li>
-            <li class="card" data-reveal style="--i:1">
-              <svg class="card-icon" aria-hidden="true"><use href="#i-pen"/></svg>
-              <h4>Notification of changes</h4>
-              <p>Report changes of address, marital status, employment or nationality to the INM.</p>
-            </li>
-          </ul>
+          <div class="frame frame--photo span-6 start-7">
+            <!-- Imagen pendiente: img/servicios-trabajo (1:1). -->
+            <div class="slot" aria-hidden="true">
+              <span class="slot__file">servicios-trabajo · 1:1</span>
+              <span>Signing a contract</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="como-funciona" class="section section-sand">
-      <div class="container">
-        <header class="section-header" data-reveal>
-          <p class="eyebrow">How it works</p>
-          <h2>Three steps, from home</h2>
-        </header>
-        <ol class="steps">
-          <li class="step" data-reveal>
-            <span class="step-number" aria-hidden="true">1</span>
-            <svg class="step-icon" aria-hidden="true"><use href="#i-chat"/></svg>
-            <h3>You message me</h3>
-            <p>Tell me about your situation on WhatsApp or by email.</p>
+    <section class="section statement ground-surface" id="sobre-mi" data-moment="word-highlight" aria-label="About me">
+      <div class="wrap">
+        <p class="t-label">About me</p>
+        <p class="mo-wh__text">I worked 8 years at Mexico’s National Immigration Institute. I know which documents are required, where cases get stuck and how to build a <strong>complete file</strong> from day one.</p>
+        <dl class="facts">
+          <div>
+            <dt>Hundreds of cases</dt>
+            <dd>of foreign nationals handled at the INM</dd>
+          </div>
+          <div>
+            <dt>Since 2022</dt>
+            <dd>working independently</dd>
+          </div>
+          <div>
+            <dt>Hermosillo, Sonora</dt>
+            <dd>in person, and online from any country</dd>
+          </div>
+          <div>
+            <dt>English and Spanish</dt>
+            <dd>for your whole process</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section ground-surface" id="proceso" aria-labelledby="proceso-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="proceso-h">Your case in 3 steps</h2>
+        </div>
+        <ol class="grid steps">
+          <li class="card step span-4">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>You tell me your situation</h3>
+            <p>On WhatsApp or by email, in English or Spanish.</p>
+            <!-- Imagen pendiente: img/paso-1 (4:3). -->
+            <div class="panel slot" aria-hidden="true">
+              <span class="slot__file">paso-1 · 4:3</span>
+              <span>A message from a phone</span>
+            </div>
           </li>
-          <li class="step" data-reveal style="--i:1">
-            <span class="step-number" aria-hidden="true">2</span>
-            <svg class="step-icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <li class="card step span-4">
+            <span class="step-num" aria-hidden="true">2</span>
             <h3>I review your case for free</h3>
             <p>I tell you which process fits you and send a no-obligation quote.</p>
+            <!-- Imagen pendiente: img/paso-2 (4:3). -->
+            <div class="panel slot" aria-hidden="true">
+              <span class="slot__file">paso-2 · 4:3</span>
+              <span>Reviewing the file</span>
+            </div>
           </li>
-          <li class="step" data-reveal style="--i:2">
-            <span class="step-number" aria-hidden="true">3</span>
-            <svg class="step-icon" aria-hidden="true"><use href="#i-laptop"/></svg>
-            <h3>I'm with you until the end</h3>
-            <p>I prepare your file and guide you online through the whole process.</p>
+          <li class="card step span-4">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>I prepare your file</h3>
+            <p>We gather every document and I guide you online until the process is done.</p>
+            <!-- Imagen pendiente: img/paso-3 (4:3). -->
+            <div class="panel slot" aria-hidden="true">
+              <span class="slot__file">paso-3 · 4:3</span>
+              <span>Video call</span>
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <section id="sobre-mi" class="section">
-      <div class="container about">
-        <div class="about-photo" data-reveal>
-          <img src="../img/anait.svg" width="400" height="400" alt="Anait Ceja" loading="lazy">
+    <section class="section section--faq" id="preguntas" aria-labelledby="preguntas-h">
+      <div class="wrap grid">
+        <div class="span-5 faq-head">
+          <h2 id="preguntas-h">Common questions</h2>
+          <p class="muted">Another question? Write to me and I’ll answer.</p>
+          <a class="btn btn--secondary" data-contact="email" href="mailto:migratoriosmxs@gmail.com?subject=Free%20review%20of%20my%20immigration%20case">Send me an email</a>
         </div>
-        <div class="about-text">
-          <p class="eyebrow" data-reveal>About me</p>
-          <h2 data-reveal style="--i:1">I know the process inside and out</h2>
-          <p data-reveal style="--i:2">
-            I'm Anait Ceja. I worked for eight years at Mexico's National Immigration Institute (2014–2022), handling hundreds of foreigners' cases. Since 2022 I've independently helped people from all over the world make Mexico their home.
-          </p>
-          <p data-reveal style="--i:3">
-            I know which documents are required, at which stages delays typically arise, and how to prepare a complete file from the start.
-          </p>
-          <ul class="about-facts" data-reveal style="--i:4">
-            <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
-              I live in Hermosillo, Sonora. If you're in the area, I can also meet in person.
-            </li>
-            <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg>
-              Online service anywhere in Mexico and the world.
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacto" class="section contact">
-      <div class="container contact-inner" data-reveal>
-        <h2>Ready to get started?</h2>
-        <p class="lead">Tell me about your case. The review is free and the quote comes with no obligation.</p>
-        <div class="cta-row cta-center">
-          <a class="btn btn-primary btn-on-dark btn-contact" data-contact="whatsapp" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20a%20free%20review%20of%20my%20immigration%20case." target="_blank" rel="noopener">
-            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-            <span class="btn-text">
-              <span class="btn-label">WhatsApp</span>
-              <span class="btn-detail">+52 664 735 8258</span>
-            </span>
-          </a>
-          <a class="btn btn-ghost btn-contact" data-contact="email" href="mailto:migratoriosmxs@gmail.com?subject=Free%20review%20of%20my%20immigration%20case">
-            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
-            <span class="btn-text">
-              <span class="btn-label">Email</span>
-              <span class="btn-detail">migratoriosmxs@gmail.com</span>
-            </span>
-          </a>
+        <div class="faq span-6 start-7">
+          <div class="faq__item">
+            <h3>How much does the case review cost?</h3>
+            <p>Nothing. The review is free, and then I send you a no-obligation quote for your process.</p>
+          </div>
+          <div class="faq__item">
+            <h3>Do I need to be in Hermosillo?</h3>
+            <p>No. I work online with people anywhere in Mexico or abroad. If you live in Hermosillo, we can also meet in person.</p>
+          </div>
+          <div class="faq__item">
+            <h3>Are you a lawyer?</h3>
+            <p>No. I handle immigration paperwork and I’m not a law firm: I prepare your file and guide you through each step.</p>
+          </div>
+          <div class="faq__item">
+            <h3>Can we work in Spanish too?</h3>
+            <p>Yes. I work in English or Spanish, on WhatsApp or by email.</p>
+          </div>
+          <div class="faq__item">
+            <h3>How do I get started?</h3>
+            <p>Message me with your nationality, where you are and what you want to do in Mexico. If you’re unsure which process fits, we work it out together.</p>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-brand">Anait Ceja · Mexico Expat Services</p>
-      <p class="disclaimer">Immigration paperwork services. We are not a law firm.</p>
-      <p class="copyright">© <span id="year">2026</span> Anait Ceja</p>
+  <footer class="closing footer--dark ground-inverse" id="contacto" aria-labelledby="close-h">
+    <div class="wrap">
+      <div class="closing__cta close--word">
+        <div class="close__head">
+          <div class="section-head">
+            <h2 id="close-h">Tell me about your case</h2>
+            <p>The review is free and the quote comes with no obligation.</p>
+          </div>
+          <a class="btn btn--primary" data-contact="whatsapp" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20a%20free%20review%20of%20my%20immigration%20case." target="_blank" rel="noopener">Get a free case review</a>
+        </div>
+        <p class="close__word" aria-hidden="true">Anait Ceja</p>
+      </div>
+      <div class="closing__links">
+        <div class="grid footer__cols">
+          <div class="footer__col span-6">
+            <h3>Sections</h3>
+            <ul>
+              <li><a href="#servicios">Services</a></li>
+              <li><a href="#sobre-mi">About</a></li>
+              <li><a href="#proceso">Process</a></li>
+              <li><a href="#preguntas">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer__col span-6 start-7">
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="https://wa.me/526647358258" target="_blank" rel="noopener">WhatsApp +52 664 735 8258</a></li>
+              <li><a class="footer__email" href="mailto:migratoriosmxs@gmail.com">migratoriosmxs@gmail.com</a></li>
+              <li>Hermosillo, Sonora, and online</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__legal">
+          <p>© <span id="year">2026</span> Anait Ceja · Immigration paperwork services. We are not a law firm.</p>
+          <a href="../" hreflang="es">Versión en español</a>
+        </div>
+      </div>
     </div>
   </footer>
 
-  <a class="cta-bar" data-contact="whatsapp" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20a%20free%20review%20of%20my%20immigration%20case." target="_blank" rel="noopener">
-    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-    Free review on WhatsApp
-  </a>
-
-  <a class="whatsapp-float" data-contact="whatsapp" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20a%20free%20review%20of%20my%20immigration%20case." target="_blank" rel="noopener">
-    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-    <span class="visually-hidden">Message me on WhatsApp</span>
-  </a>
+  <nav class="actionbar" aria-label="Quick contact">
+    <a class="btn btn--primary cta-bar" data-contact="whatsapp" href="https://wa.me/526647358258?text=Hi%20Anait%2C%20I'd%20like%20a%20free%20review%20of%20my%20immigration%20case." target="_blank" rel="noopener">Get a free case review</a>
+  </nav>
 </body>
 </html>

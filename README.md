@@ -11,14 +11,15 @@ Página de una sola sección para los servicios de gestoría migratoria de Anait
 | `index.html` | Página en español (generada, no editar) |
 | `en/index.html` | Página en inglés (generada, no editar) |
 | `styles.css` | Diseño; los colores están en variables al inicio (`:root`) |
-| `script.js` | Menú móvil, barra de WhatsApp y animaciones |
-| `img/` | Imágenes: `hero.webp` (banner), `banner-es/en.webp` (vista previa al compartir), `anait.svg` (foto provisional), `favicon.svg` |
+| `script.js` | Menú móvil, barra de WhatsApp, enlace del menú de la sección en pantalla y aviso de idioma |
+| `assets/moments/` | La frase de «Sobre mí» que se ilumina al pasar; copiada sin cambios de taste-skill (licencia MIT, ver `assets/moments/LICENSE`) |
+| `img/` | Imágenes: `banner-es/en.jpg` (vista previa al compartir, 1200 × 630) y `favicon.svg`. Las fotos de la página aún no están: ver abajo |
 
 ## Cómo hacer cambios
 
 1. Edita `src/index.html` (textos) o `build.js` (títulos, descripciones, WhatsApp, correo, servicios para Google).
 2. Genera las páginas: `node build.js`
-3. Corre las pruebas: `node --test tests/` (avisan si olvidaste el paso 2).
+3. Corre las pruebas: `node --test tests/*.test.js` (avisan si olvidaste el paso 2).
 4. Haz commit y push de todo, incluidas `index.html` y `en/index.html`.
 
 Reglas del archivo fuente: cada `<span lang>` debe contener solo texto (sin otras etiquetas), y cada texto visible va en los dos idiomas.
@@ -26,7 +27,7 @@ Reglas del archivo fuente: cada `<span lang>` debe contener solo texto (sin otra
 ## Cambios comunes
 
 - **WhatsApp o correo:** edita `WHATSAPP_NUMBER` y `EMAIL` al inicio de `build.js`, y el texto visible en la sección de contacto de `src/index.html` (busca `664 735 8258` y `migratoriosmxs`).
-- **Foto de Anait:** guarda la foto como `img/anait.webp` (cuadrada, unos 800×800 px) y en `src/index.html` cambia `img/anait.svg` por `img/anait.webp`.
+- **Fotos:** en `src/index.html`, cada foto pendiente es un `<div class="slot">` con el nombre del archivo que espera (`anait`, `servicios-personas`, `servicios-trabajo`, `paso-1`, `paso-2`, `paso-3`). Los prompts para crearlas en Google Flow están en el documento de prompts. Guarda cada imagen en `img/` en formato WebP y cambia su `.slot` por un `<img>` con su texto alternativo en los dos idiomas.
 
 ## Ver la página en tu computadora
 
@@ -40,7 +41,7 @@ python3 -m http.server 8000
 ## Pruebas
 
 ```bash
-node --test tests/
+node --test tests/*.test.js
 ```
 
 ## Publicar en GitHub Pages

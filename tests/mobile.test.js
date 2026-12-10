@@ -30,10 +30,10 @@ test("el botón del menú es accesible", () => {
 });
 
 test("existe la barra fija de WhatsApp con texto visible", () => {
-  assert.match(html, /class="cta-bar"[^>]*data-contact="whatsapp"/);
+  assert.match(html, /<nav class="actionbar"[^>]*>\s*<a class="[^"]*\bcta-bar\b[^"]*"[^>]*data-contact="whatsapp"/);
 });
 
 test("los botones de contacto no cortan el correo a media palabra", () => {
   assert.doesNotMatch(css, /word-break:\s*break-all/);
-  assert.match(html, /class="btn-detail"[^>]*>migratoriosmxs@gmail\.com</);
+  assert.match(html, /<a[^>]*href="mailto:migratoriosmxs@gmail\.com"[^>]*>migratoriosmxs@gmail\.com<\/a>/);
 });
