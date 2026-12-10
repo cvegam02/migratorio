@@ -189,6 +189,9 @@ main > section > .wrap > .fill { flex: 1 1 0; min-height: 0; }
     display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr; grid-auto-rows: auto;
   }
   main > section:not(.hero) > .wrap, footer.closing > .wrap { height: auto; }
+  /* la barra fija de WhatsApp solo necesita su espacio al final de la página */
+  main > section:not(.hero) { min-height: 0; padding: 64px 0 32px; }
+  main > section.statement { min-height: 100svh; }
 }
 
 /* el encabezado de una sección */
@@ -389,7 +392,7 @@ main > section > .wrap > .services.fill { flex: 1 0 auto; }
 }
 @media (max-width: 1023px) {
   .services { display: flex; flex-direction: column; gap: var(--s-6); }
-  .services > .frame { flex: none; height: auto; aspect-ratio: 2 / 1; min-height: 0; }
+  .services > .frame { flex: none; height: auto; aspect-ratio: 3 / 2; min-height: 0; }
 }
 
 /* ---------------------------------------------------------------- sobre mí: la frase que se ilumina */
@@ -405,6 +408,7 @@ main > section > .wrap > .services.fill { flex: 1 0 auto; }
 .facts dt { font-weight: 500; }
 .facts :is(dt, dd) { text-wrap: pretty; }
 @media (max-width: 1023px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 639px) { .services > .frame { aspect-ratio: 4 / 3; } }
 @media (max-width: 479px) { .facts { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------------------------------------------------------------- proceso: tres pasos */
